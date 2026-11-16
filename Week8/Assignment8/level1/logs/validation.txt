@@ -1,0 +1,83 @@
+$ uname -srmo
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+status=0
+$ ./faultwatch -- /usr/bin/true
+exit PID=498 status=0 wait4_minflt=59 wait4_majflt=0
+status=0
+$ ./faultwatch --delay .05 --interval .08 -- /usr/bin/sleep .3
+PID 500 elapsed_seconds=0.050148 baseline
+minflt_total=394 majflt_total=0 minflt_delta=N/A majflt_delta=N/A
+process status VmRSS_KiB=6664 RssAnon_KiB=1168 RssFile_KiB=5496 RssShmem_KiB=0 VmPTE_KiB=72
+process smaps Rss_KiB=6664 Pss_KiB=4312 Private_Dirty_KiB=1168 Shared_Clean_KiB=2508 AnonHugePages_KiB=0
+PID 500 elapsed_seconds=0.130270 sample_seconds=0.080122
+minflt_total=423 majflt_total=0 minflt_delta=29 majflt_delta=0
+process status VmRSS_KiB=7648 RssAnon_KiB=1224 RssFile_KiB=6424 RssShmem_KiB=0 VmPTE_KiB=72
+process smaps Rss_KiB=7648 Pss_KiB=5183 Private_Dirty_KiB=1224 Shared_Clean_KiB=2636 AnonHugePages_KiB=0
+PID 500 elapsed_seconds=0.210416 sample_seconds=0.080146
+minflt_total=423 majflt_total=0 minflt_delta=0 majflt_delta=0
+process status VmRSS_KiB=7648 RssAnon_KiB=1224 RssFile_KiB=6424 RssShmem_KiB=0 VmPTE_KiB=72
+process smaps Rss_KiB=7648 Pss_KiB=5183 Private_Dirty_KiB=1224 Shared_Clean_KiB=2636 AnonHugePages_KiB=0
+PID 500 elapsed_seconds=0.290545 sample_seconds=0.080129
+minflt_total=423 majflt_total=0 minflt_delta=0 majflt_delta=0
+process status VmRSS_KiB=7648 RssAnon_KiB=1224 RssFile_KiB=6424 RssShmem_KiB=0 VmPTE_KiB=72
+process smaps Rss_KiB=7648 Pss_KiB=5183 Private_Dirty_KiB=1224 Shared_Clean_KiB=2636 AnonHugePages_KiB=0
+exit PID=500 status=0 wait4_minflt=432 wait4_majflt=0
+status=0
+$ ./memory_workload dense
+checkpoint baseline PID=502
+checkpoint touched PID=502 START=0x70fbef700000 END=0x70fbef800000 BYTES=1048576
+status=0
+$ ./faultwatch -- ./memory_workload dense
+checkpoint baseline PID=504
+checkpoint touched PID=504 START=0x7dcb3dcd8000 END=0x7dcb3ddd8000 BYTES=1048576
+exit PID=504 status=0 wait4_minflt=320 wait4_majflt=1
+status=0
+$ /usr/bin/time -f "GNU time minor=%R major=%F" ./memory_workload dense
+checkpoint baseline PID=506
+checkpoint touched PID=506 START=0x7ca5f0300000 END=0x7ca5f0400000 BYTES=1048576
+GNU time minor=333 major=1
+status=0
+$ ./faultwatch --range 1000-1001 495
+usage: faultwatch [--range START-END] [--pfn] [--interval SEC] PID
+       faultwatch [--delay SEC] [--interval SEC] -- COMMAND [ARGS...]
+faultwatch: error: --range must be ascending and aligned to the base page size
+status=2
+$ ./faultwatch --range 1000-2000 -- /usr/bin/true
+usage: faultwatch [--range START-END] [--pfn] [--interval SEC] PID
+       faultwatch [--delay SEC] [--interval SEC] -- COMMAND [ARGS...]
+faultwatch: error: PID, --range and --pfn are available only in PID mode
+status=2
+$ ./faultwatch --interval 0 495
+usage: faultwatch [--range START-END] [--pfn] [--interval SEC] PID
+       faultwatch [--delay SEC] [--interval SEC] -- COMMAND [ARGS...]
+faultwatch: error: --interval must be positive
+status=2
+$ ./faultwatch 2147483647
+faultwatch: [Errno 2] No such file or directory: '/proc/2147483647'
+status=1
+$ ./faultwatch -- ./absent-command
+exec ./absent-command: [Errno 2] No such file or directory: './absent-command'
+status=127
+$ ./faultwatch --interval .05 513
+PID 513 elapsed_seconds=0.000001 baseline
+process status VmRSS_KiB=11016 RssAnon_KiB=3744 RssFile_KiB=7272 RssShmem_KiB=0 VmPTE_KiB=72
+process smaps Rss_KiB=11016 Pss_KiB=4870 Private_Dirty_KiB=3744 Shared_Clean_KiB=7260 AnonHugePages_KiB=0
+PID 513 elapsed_seconds=0.051383 sample_seconds=0.051382
+minflt_total=1105 majflt_total=0 minflt_delta=0 majflt_delta=0
+process status VmRSS_KiB=11016 RssAnon_KiB=3744 RssFile_KiB=7272 RssShmem_KiB=0 VmPTE_KiB=72
+process smaps Rss_KiB=11016 Pss_KiB=4870 Private_Dirty_KiB=3744 Shared_Clean_KiB=7260 AnonHugePages_KiB=0
+PID 513 elapsed_seconds=0.102601 sample_seconds=0.051218
+minflt_total=1105 majflt_total=0 minflt_delta=0 majflt_delta=0
+process status VmRSS_KiB=11016 RssAnon_KiB=3744 RssFile_KiB=7272 RssShmem_KiB=0 VmPTE_KiB=72
+process smaps Rss_KiB=11016 Pss_KiB=4870 Private_Dirty_KiB=3744 Shared_Clean_KiB=7260 AnonHugePages_KiB=0
+PID mode SIGINT: observer exited 130; target remained alive
+PID 513 elapsed_seconds=0.000001 baseline
+process status VmRSS_KiB=11016 RssAnon_KiB=3744 RssFile_KiB=7272 RssShmem_KiB=0 VmPTE_KiB=72
+process smaps Rss_KiB=N/A Pss_KiB=N/A Private_Dirty_KiB=N/A Shared_Clean_KiB=N/A AnonHugePages_KiB=N/A
+smaps unavailable fields: Rss, Pss, Private_Dirty, Shared_Clean, AnonHugePages
+faultwatch: [Errno 3] No such process: 'stat'
+$ ./faultwatch -- /bin/sh -c "trap \"\" TERM; echo child-ready; sleep 4 & wait"
+child-ready
+interrupt: SIGTERM to process group 517, timeout=1s
+interrupt: SIGKILL to process group 517
+exit PID=517 status=-9 wait4_minflt=75 wait4_majflt=0
