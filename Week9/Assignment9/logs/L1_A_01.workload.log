@@ -1,0 +1,3 @@
+$ sleep 50
+clock_monotonic_s=217.970584 phase=command_start
+clock_monotonic_s=267.978486 phase=command_end status=0

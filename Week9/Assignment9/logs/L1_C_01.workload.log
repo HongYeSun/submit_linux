@@ -1,0 +1,13 @@
+$ '/mnt/c/Users/kelly/바탕 화면/Linux_lecture/2026_Linux-Systems-and-Performance_Lecture/Week9/Assignment9/memhog' file /home/kelly/assignment9-level1-data.bin --rate 400 --loops 1 --bytes 7735345152
+clock_monotonic_s=580.453812 phase=command_start
+clock_monotonic_s=580.456585 phase=file_start file_bytes=11603542016 target_bytes=7735345152 loops=1 rate_MiB_s=400
+clock_monotonic_s=598.900167 phase=file_pass pass=1 bytes_read=7735345152 elapsed_s=18.442584 throughput_MiB_s=400.00
+clock_monotonic_s=598.901166 phase=file_end total_bytes=7735345152 elapsed_s=18.443585 throughput_MiB_s=399.98 status=ok
+clock_monotonic_s=598.914571 phase=command_end status=0
+$ '/mnt/c/Users/kelly/바탕 화면/Linux_lecture/2026_Linux-Systems-and-Performance_Lecture/Week9/Assignment9/memhog' anon 6962581504 --rate 0 --hold 25
+clock_monotonic_s=598.915339 phase=command_start
+clock_monotonic_s=598.922969 phase=fill_start requested_bytes=6962581504 actual_bytes=6962581504 pages=1699849 rate_MiB_s=0
+clock_monotonic_s=601.503310 phase=fill_end bytes_written=6962581504 pages=1699849 elapsed_s=2.580341 status=ok
+clock_monotonic_s=601.504247 phase=hold_start requested_s=25
+clock_monotonic_s=626.505099 phase=hold_end status=ok
+clock_monotonic_s=626.817867 phase=command_end status=0

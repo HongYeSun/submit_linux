@@ -1,0 +1,14 @@
+clock_monotonic_s=454.325715 phase=probe_start actual_bytes=65536 pages=16 interval_ms=100
+clock_monotonic_s=459.325897 phase=probe_window window_start_s=454.325715 window_end_s=459.325897 n=51 p50_us=78 p99_us=293 max_us=293
+clock_monotonic_s=464.426216 phase=probe_window window_start_s=459.325897 window_end_s=464.426216 n=51 p50_us=91 p99_us=1414 max_us=1414
+clock_monotonic_s=469.525880 phase=probe_window window_start_s=464.426216 window_end_s=469.525880 n=51 p50_us=148 p99_us=2917 max_us=2917
+clock_monotonic_s=474.525936 phase=probe_window window_start_s=469.525880 window_end_s=474.525936 n=50 p50_us=67 p99_us=811 max_us=811
+clock_monotonic_s=479.526355 phase=probe_window window_start_s=474.525936 window_end_s=479.526355 n=50 p50_us=236 p99_us=2292 max_us=2292
+clock_monotonic_s=484.626915 phase=probe_window window_start_s=479.526355 window_end_s=484.626915 n=51 p50_us=222 p99_us=1954 max_us=1954
+clock_monotonic_s=489.725893 phase=probe_window window_start_s=484.626915 window_end_s=489.725893 n=51 p50_us=97 p99_us=1134 max_us=1134
+clock_monotonic_s=494.725991 phase=probe_window window_start_s=489.725893 window_end_s=494.725991 n=50 p50_us=70 p99_us=365 max_us=365
+clock_monotonic_s=499.727003 phase=probe_window window_start_s=494.725991 window_end_s=499.727003 n=50 p50_us=141 p99_us=1270 max_us=1270
+clock_monotonic_s=504.825890 phase=probe_window window_start_s=499.727003 window_end_s=504.825890 n=51 p50_us=181 p99_us=1507 max_us=1507
+clock_monotonic_s=509.825930 phase=probe_window window_start_s=504.825890 window_end_s=509.825930 n=50 p50_us=65 p99_us=2546 max_us=2546
+clock_monotonic_s=514.729820 phase=probe_window window_start_s=509.825930 window_end_s=514.729820 n=49 p50_us=71 p99_us=1958 max_us=1958
+clock_monotonic_s=514.729820 phase=probe_final window_start_s=454.325715 window_end_s=514.729820 n=605 p50_us=99 p99_us=1872 max_us=2917

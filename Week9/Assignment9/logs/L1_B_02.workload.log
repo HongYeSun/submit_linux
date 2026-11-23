@@ -1,0 +1,7 @@
+$ '/mnt/c/Users/kelly/바탕 화면/Linux_lecture/2026_Linux-Systems-and-Performance_Lecture/Week9/Assignment9/memhog' file /home/kelly/assignment9-level1-data.bin --rate 400 --loops 2
+clock_monotonic_s=459.320316 phase=command_start
+clock_monotonic_s=459.323118 phase=file_start file_bytes=11603542016 target_bytes=11603542016 loops=2 rate_MiB_s=400
+clock_monotonic_s=486.989487 phase=file_pass pass=1 bytes_read=11603542016 elapsed_s=27.665209 throughput_MiB_s=400.00
+clock_monotonic_s=514.655748 phase=file_pass pass=2 bytes_read=11603542016 elapsed_s=27.665180 throughput_MiB_s=400.00
+clock_monotonic_s=514.657027 phase=file_end total_bytes=23207084032 elapsed_s=55.332752 throughput_MiB_s=399.98 status=ok
+clock_monotonic_s=514.658466 phase=command_end status=0

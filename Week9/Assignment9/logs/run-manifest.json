@@ -1,0 +1,15 @@
+{
+  "collector": "python3 student_support/sample.py <csv> --seconds 75 --interval 1",
+  "probe": "timeout --signal=INT 72s ./memhog probe --interval 100 --size 64",
+  "runs": [
+    {"case":"A","repeat":1,"collector_csv":"L1_A_01.csv","workload_start_monotonic_s":217.96825293,"workload_end_monotonic_s":267.980640397,"workload_elapsed_s":50.012387467,"workload_statuses":[0],"collector_status":0,"probe_status":130},
+    {"case":"A","repeat":2,"collector_csv":"L1_A_02.csv","workload_start_monotonic_s":278.282344338,"workload_end_monotonic_s":328.290599356,"workload_elapsed_s":50.008255018,"workload_statuses":[0],"collector_status":0,"probe_status":130},
+    {"case":"A","repeat":3,"collector_csv":"L1_A_03.csv","workload_start_monotonic_s":338.448162518,"workload_end_monotonic_s":388.455651143,"workload_elapsed_s":50.007488625,"workload_statuses":[0],"collector_status":0,"probe_status":130},
+    {"case":"B","repeat":1,"collector_csv":"L1_B_01.csv","workload_start_monotonic_s":398.768219225,"workload_end_monotonic_s":454.114727972,"workload_elapsed_s":55.346508747,"workload_statuses":[0],"collector_status":0,"probe_status":130},
+    {"case":"B","repeat":2,"collector_csv":"L1_B_02.csv","workload_start_monotonic_s":459.318179144,"workload_end_monotonic_s":514.664037971,"workload_elapsed_s":55.345858827,"workload_statuses":[0],"collector_status":0,"probe_status":130},
+    {"case":"B","repeat":3,"collector_csv":"L1_B_03.csv","workload_start_monotonic_s":519.892532251,"workload_end_monotonic_s":575.238202629,"workload_elapsed_s":55.345670378,"workload_statuses":[0],"collector_status":0,"probe_status":130},
+    {"case":"C","repeat":1,"collector_csv":"L1_C_01.csv","workload_start_monotonic_s":580.451761216,"workload_end_monotonic_s":626.820032032,"workload_elapsed_s":46.368270816,"workload_statuses":[0,0],"collector_status":0,"probe_status":130},
+    {"case":"C","repeat":2,"collector_csv":"L1_C_02.csv","workload_start_monotonic_s":640.620456083,"workload_end_monotonic_s":686.932422581,"workload_elapsed_s":46.311966498,"workload_statuses":[0,0],"collector_status":0,"probe_status":130},
+    {"case":"C","repeat":3,"collector_csv":"L1_C_03.csv","workload_start_monotonic_s":700.820645358,"workload_end_monotonic_s":747.449896554,"workload_elapsed_s":46.629251196,"workload_statuses":[0,0],"collector_status":0,"probe_status":130}
+  ]
+}
