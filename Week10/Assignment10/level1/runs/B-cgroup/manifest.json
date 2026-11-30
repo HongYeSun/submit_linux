@@ -1,0 +1,25 @@
+{
+  "command": [
+    "./level1/memhog",
+    "anon",
+    "48MiB",
+    "--rate",
+    "8",
+    "--hold",
+    "3"
+  ],
+  "cgroup": "/sys/fs/cgroup/lab10-course-w10l1/lab10-3d7e0594ea7b",
+  "uid": 1000,
+  "max_bytes": 33554432,
+  "wall_start": 1796078926.1387093,
+  "monotonic_start": 657.729381321,
+  "seconds": 15.0,
+  "pid": 639,
+  "start_ticks": 65773,
+  "returncode": -9,
+  "stop_reason": "exit",
+  "kernel_logger_returncode": -15,
+  "events_final": "low 0\nhigh 0\nmax 43\noom 1\noom_kill 1\noom_group_kill 0\n",
+  "monotonic_end": 662.462978879,
+  "wall_end": 1796078930.8723114
+}

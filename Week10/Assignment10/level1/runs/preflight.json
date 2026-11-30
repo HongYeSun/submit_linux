@@ -1,0 +1,23 @@
+{
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "machine": "x86_64",
+  "page_size": 4096,
+  "cpu_count": 2,
+  "gcc": "/usr/bin/gcc",
+  "make": "/usr/bin/make",
+  "self_cgroup": "0::/non-systemd",
+  "controllers": "cpuset cpu io memory hugetlb pids rdma",
+  "delegated": "cpu memory pids",
+  "memory_psi": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+  "meminfo": "MemTotal:        8092664 kB\nMemFree:         7072204 kB\nMemAvailable:    7534804 kB\nBuffers:           51312 kB\nCached:           545808 kB\nSwapCached:            0 kB\nActive:           161908 kB\nInactive:         550412 kB\nActive(anon):       3660 kB\nInactive(anon):   115552 kB\nActive(file):     158248 kB\nInactive(file):   434860 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:              3276 kB\nWriteback:             0 kB\nAnonPages:        115320 kB\nMapped:           186464 kB\nShmem:              4144 kB\nKReclaimable:      19308 kB\nSlab:              53140 kB\nSReclaimable:      19308 kB\nSUnreclaim:        33832 kB\nKernelStack:        3088 kB\nPageTables:         6844 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     4046332 kB\nCommitted_AS:     796016 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:       28320 kB\nVmallocChunk:          0 kB\nPercpu:              848 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       35840 kB\nDirectMap2M:     4114432 kB\nDirectMap1G:    13631488 kB",
+  "swaps": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority",
+  "config": {
+    "overcommit_memory": "0",
+    "overcommit_ratio": "50",
+    "overcommit_kbytes": "0",
+    "panic_on_oom": "0",
+    "oom_kill_allocating_task": "0",
+    "swappiness": "60",
+    "compaction_proactiveness": "20"
+  }
+}

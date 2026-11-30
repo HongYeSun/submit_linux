@@ -1,0 +1,27 @@
+{
+  "command": [
+    "python3",
+    "student_support/group_load.py",
+    "./level1/memhog",
+    "--size",
+    "16MiB",
+    "--count",
+    "3",
+    "--hold",
+    "10"
+  ],
+  "cgroup": "/sys/fs/cgroup/lab10-course-w10l1/lab10-d7b5e2f0e104",
+  "uid": 1000,
+  "max_bytes": 33554432,
+  "wall_start": 1796078945.173363,
+  "monotonic_start": 676.764035429,
+  "seconds": 15.0,
+  "pid": 675,
+  "start_ticks": 67676,
+  "returncode": -9,
+  "stop_reason": "exit",
+  "kernel_logger_returncode": -15,
+  "events_final": "low 0\nhigh 0\nmax 101\noom 3\noom_kill 5\noom_group_kill 1\n",
+  "monotonic_end": 677.482737978,
+  "wall_end": 1796078945.8920703
+}

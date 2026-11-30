@@ -1,0 +1,98 @@
+[  661.731525] memhog invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=0
+[  661.731533] CPU: 1 UID: 1000 PID: 788 Comm: memhog Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[  661.731536] Call Trace:
+[  661.731537]  <TASK>
+[  661.731539]  dump_stack_lvl+0x5f/0x80
+[  661.731545]  dump_stack+0x14/0x20
+[  661.731546]  dump_header+0x48/0x170
+[  661.731550]  oom_kill_process+0x106/0x230
+[  661.731552]  out_of_memory+0x255/0x570
+[  661.731555]  mem_cgroup_out_of_memory+0xc1/0x100
+[  661.731559]  try_charge_memcg+0x443/0x6b0
+[  661.731561]  charge_memcg+0x34/0x80
+[  661.731562]  __mem_cgroup_charge+0x31/0x90
+[  661.731564]  do_anonymous_page+0x3e1/0xa70
+[  661.731596]  ? ___pte_offset_map+0x20/0x150
+[  661.731599]  __handle_mm_fault+0x7f2/0x870
+[  661.731602]  handle_mm_fault+0x175/0x340
+[  661.731604]  do_user_addr_fault+0x174/0x710
+[  661.731608]  exc_page_fault+0x6d/0x140
+[  661.731610]  asm_exc_page_fault+0x2b/0x30
+[  661.731612] RIP: 0033:0x5c7629b350cd
+[  661.731614] Code: 48 c7 45 d0 00 00 00 00 eb 4e 48 8b 5d 98 48 8b 45 d0 ba 00 00 00 00 48 f7 f3 89 c1 48 8b 55 e0 48 8b 45 d0 48 01 d0 8d 51 01 <88> 10 48 8b 55 98 48 8b 45 d0 48 8d 0c 02 48 8b 55 e8 48 8b 45 b8
+[  661.731631] RSP: 002b:00007fff9e7b70f0 EFLAGS: 00010206
+[  661.731632] RAX: 00007b1739bc7000 RBX: 0000000000001000 RCX: 0000000000001fc7
+[  661.731633] RDX: 0000000000001fc8 RSI: 00007fff9e7b7040 RDI: 00007b173ae2f010
+[  661.731634] RBP: 00007fff9e7b7160 R08: 000000000003d80a R09: 002b55fa719896ed
+[  661.731635] R10: 00007b173ae2f000 R11: 00007b173ae34000 R12: 00007fff9e7b7368
+[  661.731636] R13: 0000000000000007 R14: 00007b173ae74000 R15: 00005c7629b38cd0
+[  661.731639]  </TASK>
+[  661.731640] memory: usage 32768kB, limit 32768kB, failcnt 26
+[  661.731644] swap: usage 0kB, limit 0kB, failcnt 0
+[  661.731645] Memory cgroup stats for /wsl-user/distro-92/lab10-course-w10l1/lab10-3d7e0594ea7b:
+[  661.731659] anon 33419264
+[  661.731660] file 0
+[  661.731661] kernel 135168
+[  661.731662] kernel_stack 0
+[  661.731662] pagetables 122880
+[  661.731663] sec_pagetables 0
+[  661.731664] percpu 64
+[  661.731664] sock 0
+[  661.731665] vmalloc 0
+[  661.731666] shmem 0
+[  661.731666] file_mapped 0
+[  661.731682] file_dirty 0
+[  661.731682] file_writeback 0
+[  661.731683] swapcached 0
+[  661.731684] anon_thp 0
+[  661.731684] file_thp 0
+[  661.731685] shmem_thp 0
+[  661.731686] inactive_anon 33337344
+[  661.731686] active_anon 4096
+[  661.731687] inactive_file 0
+[  661.731688] active_file 0
+[  661.731688] unevictable 0
+[  661.731689] slab_reclaimable 0
+[  661.731690] slab_unreclaimable 9760
+[  661.731690] slab 9760
+[  661.731691] workingset_refault_anon 0
+[  661.731691] workingset_refault_file 0
+[  661.731692] workingset_activate_anon 0
+[  661.731693] workingset_activate_file 0
+[  661.731707] workingset_restore_anon 0
+[  661.731708] workingset_restore_file 0
+[  661.731709] workingset_nodereclaim 0
+[  661.731709] pgdemote_kswapd 0
+[  661.731710] pgdemote_direct 0
+[  661.731710] pgdemote_khugepaged 0
+[  661.731711] pgdemote_proactive 0
+[  661.731712] pgscan 0
+[  661.731712] pgsteal 0
+[  661.731713] pswpin 0
+[  661.731714] pswpout 0
+[  661.731714] pgscan_kswapd 0
+[  661.731715] pgscan_direct 0
+[  661.731716] pgscan_khugepaged 0
+[  661.731716] pgscan_proactive 0
+[  661.731717] pgsteal_kswapd 0
+[  661.731717] pgsteal_direct 0
+[  661.731718] pgsteal_khugepaged 0
+[  661.731719] pgsteal_proactive 0
+[  661.731719] pgfault 8271
+[  661.731720] pgmajfault 0
+[  661.731721] pgrefill 0
+[  661.731721] pgactivate 0
+[  661.731722] pgdeactivate 0
+[  661.731723] pglazyfree 0
+[  661.731723] pglazyfreed 0
+[  661.731724] swpin_zero 0
+[  661.731724] swpout_zero 0
+[  661.731725] thp_fault_alloc 0
+[  661.731726] thp_collapse_alloc 0
+[  661.731726] thp_swpout 0
+[  661.731727] thp_swpout_fallback 0
+[  661.731728] Tasks state (memory values in pages):
+[  661.731728] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[  661.731730] [    788]  1000   788    12982     8608     8128      480         0   114688        0             0 memhog
+[  661.731733] oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=distro-92,mems_allowed=0,oom_memcg=/wsl-user/distro-92/lab10-course-w10l1/lab10-3d7e0594ea7b,task_memcg=/wsl-user/distro-92/lab10-course-w10l1/lab10-3d7e0594ea7b,task=memhog,pid=788,uid=1000
+[  661.731742] Memory cgroup out of memory: Killed process 788 (memhog) total-vm:51928kB, anon-rss:32512kB, file-rss:1920kB, shmem-rss:0kB, UID:1000 pgtables:112kB oom_score_adj:0

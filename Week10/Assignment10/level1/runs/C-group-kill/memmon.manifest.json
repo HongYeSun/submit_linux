@@ -1,0 +1,11 @@
+{
+  "clock": "CLOCK_MONOTONIC",
+  "interval_s": 0.5,
+  "meminfo_units": "KiB",
+  "targets": {
+    "cgroups": [
+      "/sys/fs/cgroup/lab10-course-w10l1/lab10-d7b5e2f0e104"
+    ],
+    "pids": []
+  }
+}

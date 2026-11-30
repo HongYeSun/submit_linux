@@ -1,0 +1,3 @@
+t=657.589021 event=anon_start bytes=16777216 rate_mib_s=4
+t=661.589111 event=anon_touched bytes=16777216
+t=676.591182 event=anon_end interrupted=0

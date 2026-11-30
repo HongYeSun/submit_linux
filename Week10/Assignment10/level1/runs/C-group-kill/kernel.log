@@ -1,0 +1,110 @@
+[  676.947342] memhog invoked oom-killer: gfp_mask=0x100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[  676.947351] CPU: 1 UID: 1000 PID: 830 Comm: memhog Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[  676.947354] Call Trace:
+[  676.947356]  <TASK>
+[  676.947358]  dump_stack_lvl+0x5f/0x80
+[  676.947363]  dump_stack+0x14/0x20
+[  676.947366]  dump_header+0x48/0x170
+[  676.947369]  oom_kill_process+0x106/0x230
+[  676.947372]  out_of_memory+0x255/0x570
+[  676.947375]  mem_cgroup_out_of_memory+0xc1/0x100
+[  676.947405]  try_charge_memcg+0x443/0x6b0
+[  676.947408]  charge_memcg+0x34/0x80
+[  676.947409]  __mem_cgroup_charge+0x31/0x90
+[  676.947412]  filemap_add_folio+0x8c/0x220
+[  676.947415]  ? filemap_alloc_folio_noprof+0xfa/0x110
+[  676.947418]  __filemap_get_folio+0x19f/0x310
+[  676.947440]  filemap_fault+0x110/0x1340
+[  676.947443]  __do_fault+0x39/0x190
+[  676.947446]  do_fault+0x2e2/0x6d0
+[  676.947447]  __handle_mm_fault+0x66b/0x870
+[  676.947452]  handle_mm_fault+0x175/0x340
+[  676.947454]  do_user_addr_fault+0x174/0x710
+[  676.947458]  exc_page_fault+0x6d/0x140
+[  676.947462]  asm_exc_page_fault+0x2b/0x30
+[  676.947463] RIP: 0033:0x5f4602a89a14
+[  676.947468] Code: Unable to access opcode bytes at 0x5f4602a899ea.
+[  676.947469] RSP: 002b:00007ffd1ac8e058 EFLAGS: 00010206
+[  676.947471] RAX: 0000000000000000 RBX: 0000000000001000 RCX: 0000000000e9e000
+[  676.947472] RDX: 4085277d69a249db RSI: 0000000000000000 RDI: 0000000000e9e000
+[  676.947474] RBP: 00007ffd1ac8e0d0 R08: 000000000000003a R09: 0000000000000000
+[  676.947475] R10: 0000000000000000 R11: 0000000000000202 R12: 00007ffd1ac8e2d8
+[  676.947476] R13: 0000000000000005 R14: 00007f1f4ad2b000 R15: 00005f4602a8dcd0
+[  676.947480]  </TASK>
+[  676.947481] memory: usage 32768kB, limit 32768kB, failcnt 47
+[  676.947487] swap: usage 0kB, limit 0kB, failcnt 0
+[  676.947488] Memory cgroup stats for /wsl-user/distro-92/lab10-course-w10l1/lab10-d7b5e2f0e104:
+[  676.947507] anon 33062912
+[  676.947509] file 0
+[  676.947509] kernel 491520
+[  676.947510] kernel_stack 49152
+[  676.947511] pagetables 344064
+[  676.947512] sec_pagetables 0
+[  676.947513] percpu 256
+[  676.947514] sock 0
+[  676.947515] vmalloc 0
+[  676.947515] shmem 0
+[  676.947516] file_mapped 0
+[  676.947517] file_dirty 0
+[  676.947518] file_writeback 0
+[  676.947518] swapcached 0
+[  676.947519] anon_thp 0
+[  676.947520] file_thp 0
+[  676.947521] shmem_thp 0
+[  676.947522] inactive_anon 33042432
+[  676.947523] active_anon 16384
+[  676.947523] inactive_file 0
+[  676.947543] active_file 0
+[  676.947544] unevictable 0
+[  676.947545] slab_reclaimable 2448
+[  676.947546] slab_unreclaimable 91168
+[  676.947547] slab 93616
+[  676.947548] workingset_refault_anon 0
+[  676.947548] workingset_refault_file 0
+[  676.947549] workingset_activate_anon 0
+[  676.947550] workingset_activate_file 0
+[  676.947551] workingset_restore_anon 0
+[  676.947552] workingset_restore_file 0
+[  676.947553] workingset_nodereclaim 0
+[  676.947554] pgdemote_kswapd 0
+[  676.947555] pgdemote_direct 0
+[  676.947556] pgdemote_khugepaged 0
+[  676.947556] pgdemote_proactive 0
+[  676.947557] pgscan 24
+[  676.947558] pgsteal 15
+[  676.947559] pswpin 0
+[  676.947560] pswpout 0
+[  676.947561] pgscan_kswapd 0
+[  676.947561] pgscan_direct 24
+[  676.947562] pgscan_khugepaged 0
+[  676.947563] pgscan_proactive 0
+[  676.947564] pgsteal_kswapd 0
+[  676.947565] pgsteal_direct 15
+[  676.947566] pgsteal_khugepaged 0
+[  676.947567] pgsteal_proactive 0
+[  676.947567] pgfault 8524
+[  676.947568] pgmajfault 3
+[  676.947569] pgrefill 12
+[  676.947570] pgactivate 8
+[  676.947571] pgdeactivate 7
+[  676.947572] pglazyfree 0
+[  676.947573] pglazyfreed 0
+[  676.947574] swpin_zero 0
+[  676.947574] swpout_zero 0
+[  676.947575] thp_fault_alloc 0
+[  676.947576] thp_collapse_alloc 0
+[  676.947577] thp_swpout 0
+[  676.947578] thp_swpout_fallback 0
+[  676.947579] Tasks state (memory values in pages):
+[  676.947580] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[  676.947581] [    825]  1000   825     5495     3868     1920     1948         0    86016        0             0 python3
+[  676.947585] [    830]  1000   830     4790     4207     3744      463         0    77824        0             0 memhog
+[  676.947588] [    831]  1000   831     4790     1600     1120      480         0    61440        0             0 memhog
+[  676.947591] [    832]  1000   832     4790     1647     1184      463         0    61440        0             0 memhog
+[  676.947612] oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=distro-92,mems_allowed=0,oom_memcg=/wsl-user/distro-92/lab10-course-w10l1/lab10-d7b5e2f0e104,task_memcg=/wsl-user/distro-92/lab10-course-w10l1/lab10-d7b5e2f0e104,task=memhog,pid=830,uid=1000
+[  676.947624] Memory cgroup out of memory: Killed process 830 (memhog) total-vm:19160kB, anon-rss:14976kB, file-rss:1852kB, shmem-rss:0kB, UID:1000 pgtables:76kB oom_score_adj:0
+[  676.948723] Tasks in /wsl-user/distro-92/lab10-course-w10l1/lab10-d7b5e2f0e104 are going to be killed due to memory.oom.group set
+[  676.948736] Memory cgroup out of memory: Killed process 825 (python3) total-vm:21980kB, anon-rss:7680kB, file-rss:7792kB, shmem-rss:0kB, UID:1000 pgtables:84kB oom_score_adj:0
+[  676.949658] Memory cgroup out of memory: Killed process 830 (memhog) total-vm:19160kB, anon-rss:14976kB, file-rss:1852kB, shmem-rss:0kB, UID:1000 pgtables:76kB oom_score_adj:0
+[  676.950952] Memory cgroup out of memory: Killed process 831 (memhog) total-vm:19160kB, anon-rss:4480kB, file-rss:1920kB, shmem-rss:0kB, UID:1000 pgtables:60kB oom_score_adj:0
+[  676.952415] Memory cgroup out of memory: Killed process 832 (memhog) total-vm:19160kB, anon-rss:4736kB, file-rss:1852kB, shmem-rss:0kB, UID:1000 pgtables:60kB oom_score_adj:0

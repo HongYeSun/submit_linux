@@ -1,0 +1,132 @@
+{
+  "clock": "CLOCK_MONOTONIC",
+  "monotonic_start": 150.076616075,
+  "monotonic_end": 154.407615706,
+  "results": [
+    {
+      "name": "reserve_touch",
+      "command": [
+        "./level1/memhog",
+        "reserve",
+        "24MiB",
+        "--touch",
+        "0.5",
+        "--step",
+        "4MiB"
+      ],
+      "returncode": 0,
+      "expected_returncodes": [
+        0
+      ],
+      "passed": true,
+      "log": "level1/runs/functional/reserve_touch.log"
+    },
+    {
+      "name": "reserve_untouched",
+      "command": [
+        "./level1/memhog",
+        "reserve",
+        "256MiB",
+        "--touch",
+        "0"
+      ],
+      "returncode": 0,
+      "expected_returncodes": [
+        0
+      ],
+      "passed": true,
+      "log": "level1/runs/functional/reserve_untouched.log"
+    },
+    {
+      "name": "adj_plus500",
+      "command": [
+        "./level1/memhog",
+        "anon",
+        "8MiB",
+        "--hold",
+        "1",
+        "--adj",
+        "500"
+      ],
+      "returncode": 0,
+      "expected_returncodes": [
+        0
+      ],
+      "passed": true,
+      "log": "level1/runs/functional/adj_plus500.log"
+    },
+    {
+      "name": "adj_minus1000",
+      "command": [
+        "./level1/memhog",
+        "anon",
+        "1MiB",
+        "--hold",
+        "0",
+        "--adj",
+        "-1000"
+      ],
+      "returncode": 1,
+      "expected_returncodes": [
+        0,
+        1
+      ],
+      "passed": true,
+      "log": "level1/runs/functional/adj_minus1000.log"
+    },
+    {
+      "name": "adj_inheritance",
+      "command": [
+        "/usr/bin/python3",
+        "level1/check_adj.py"
+      ],
+      "returncode": 0,
+      "expected_returncodes": [
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "probe",
+      "command": [
+        "timeout",
+        "3",
+        "./level1/memhog",
+        "probe",
+        "--interval",
+        "100",
+        "--size",
+        "64"
+      ],
+      "returncode": 124,
+      "expected_returncodes": [
+        0,
+        124
+      ],
+      "passed": true,
+      "log": "level1/runs/functional/probe.log"
+    },
+    {
+      "name": "oomparse_empty",
+      "command": [
+        "/usr/bin/python3",
+        "level1/oomparse.py",
+        "/dev/null",
+        "--page-size",
+        "4096",
+        "--total-pages",
+        "1",
+        "--run",
+        "parser-smoke",
+        "--output",
+        "level1/runs/functional/oomparse-smoke.jsonl"
+      ],
+      "returncode": 0,
+      "expected_returncodes": [
+        0
+      ],
+      "passed": true,
+      "log": "level1/runs/functional/oomparse_empty.log"
+    }
+  ]
+}

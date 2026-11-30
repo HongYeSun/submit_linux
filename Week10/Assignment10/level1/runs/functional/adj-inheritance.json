@@ -1,0 +1,7 @@
+{
+  "uid": 1000,
+  "before": "0",
+  "after_raise": "500",
+  "fork_exec_child": "500",
+  "child_returncode": 0
+}

@@ -1,0 +1,2 @@
+t=150.109694 event=reserve_ok mmap_result=0x7edd9ac00000 errno=0 bytes=268435456 committed_as_before_kib=793392 committed_as_after_kib=1055536 touch_fraction=0.000000 target_bytes=0
+t=150.110796 event=reserve_end elapsed_s=0.001126 interrupted=0

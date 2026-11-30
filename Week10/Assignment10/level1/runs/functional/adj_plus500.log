@@ -1,0 +1,4 @@
+t=150.118524 event=oom_score_adj requested=500 actual=500
+t=150.119339 event=anon_start bytes=8388608 rate_mib_s=0
+t=150.122614 event=anon_touched bytes=8388608
+t=151.123709 event=anon_end interrupted=0

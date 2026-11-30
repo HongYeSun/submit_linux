@@ -1,0 +1,11 @@
+{
+  "clock": "CLOCK_MONOTONIC",
+  "interval_s": 0.5,
+  "meminfo_units": "KiB",
+  "targets": {
+    "cgroups": [],
+    "pids": [
+      "424"
+    ]
+  }
+}

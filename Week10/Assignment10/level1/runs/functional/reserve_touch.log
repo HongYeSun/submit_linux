@@ -1,0 +1,5 @@
+t=150.092899 event=reserve_ok mmap_result=0x78a87fc00000 errno=0 bytes=25165824 committed_as_before_kib=793392 committed_as_after_kib=817968 touch_fraction=0.500000 target_bytes=12582912
+t=150.095474 event=touch_step bytes=4194304 memavailable_kib=7553904
+t=150.097870 event=touch_step bytes=8388608 memavailable_kib=7553904
+t=150.100155 event=touch_step bytes=12582912 memavailable_kib=7553904
+t=150.101447 event=reserve_end elapsed_s=0.008572 interrupted=0
